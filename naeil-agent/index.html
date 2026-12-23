@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="내일투어 에이전트 설치 안내. 설치 파일 다운로드와 설치 순서를 확인하세요.">
+  <meta name="color-scheme" content="light">
+  <title>내일투어 에이전트 설치 안내</title>
+  <style>
+    :root{font-family:"Malgun Gothic","Apple SD Gothic Neo",sans-serif;color:#202b3a;background:#f5f6f8;line-height:1.65;font-synthesis:none}
+    *{box-sizing:border-box}
+    body{margin:0;padding:48px 20px}
+    main{max-width:720px;margin:auto;padding:42px 48px;background:#fff;border:1px solid #dfe4eb;border-radius:12px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:24px;border-bottom:1px solid #e7ebf0}
+    .brand{font-weight:800;color:#133b70;letter-spacing:-.04em;font-size:20px}
+    .document{font-size:13px;color:#627084}
+    h1{font-size:28px;line-height:1.4;letter-spacing:-.035em;margin:28px 0 10px;color:#132b49}
+    .intro{margin:0 0 22px;color:#48586c;font-size:15px}
+    .requirement{font-size:14px;margin:0 0 22px;padding:12px 16px;background:#edf3fa;border-radius:6px;color:#24466f}
+    .download{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:11px 24px;border-radius:6px;background:#174d91;color:#fff;text-decoration:none;font-weight:700;font-size:16px;transition:background .15s}
+    .download:hover{background:#103b73}
+    .download:active{background:#092c5a}
+    a:focus-visible,summary:focus-visible{outline:3px solid #b26a00;outline-offset:4px}
+    .file-note{margin:8px 0 30px;font-size:13px;color:#627084}
+    ol{margin:0;padding:0;list-style:none;counter-reset:step}
+    ol li{position:relative;padding:0 0 22px 40px;counter-increment:step}
+    ol li::before{content:counter(step);position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:50%;background:#edf3fa;color:#174d91;font-weight:700;text-align:center;line-height:26px;font-size:14px}
+    h2{font-size:17px;line-height:1.5;margin:0 0 5px;color:#202f43}
+    li p{margin:0;color:#48586c;font-size:14px}
+    strong{font-weight:700;color:#202f43}
+    p,dd{word-break:keep-all;overflow-wrap:break-word}
+    .help{margin-top:4px;padding-top:22px;border-top:1px solid #e7ebf0}
+    .help h2{font-size:15px;margin-bottom:12px}
+    dl{margin:0;font-size:13px}
+    dl div{display:grid;grid-template-columns:108px 1fr;gap:12px;margin:8px 0}
+    dt{font-weight:700;color:#34455b}
+    dd{margin:0;color:#536278}
+    .contact{font-size:13px;color:#536278;margin:15px 0 0}
+    footer{border-top:1px solid #e7ebf0;margin-top:26px;padding-top:16px;color:#6a7788;font-size:12px;display:flex;justify-content:space-between;gap:12px}
+    @media(max-width:540px){body{padding:16px 12px}main{padding:26px 22px}h1{font-size:24px}.document{font-size:12px}.download{display:flex;width:100%}dl div{grid-template-columns:1fr;gap:1px;margin:13px 0}footer{flex-wrap:wrap}}
+    @media(prefers-reduced-motion:reduce){.download{transition:none}}
+    @page{size:A4;margin:18mm}
+    @media print{body{background:#fff;padding:0}main{max-width:none;border:0;padding:0;border-radius:0}.download{background:#fff;color:#174d91;border:1px solid #174d91;print-color-adjust:exact}li,.help{break-inside:avoid}footer{margin-top:20px}}
+  </style>
+</head>
+<body>
+  <main>
+    <header><span class="brand">내일투어</span><span class="document">에이전트 설치 안내</span></header>
+    <h1>내일투어 에이전트 설치</h1>
+    <p class="intro">설치 파일을 받고 아래 순서대로 진행하세요.</p>
+    <p class="requirement"><strong>설치 전 확인</strong> &nbsp; Windows 64비트 PC · 사내 네트워크 연결</p>
+    <a class="download" href="https://github.com/KAKNAKIAK/workspace/releases/download/naeil-agent-bootstrap-v1.0.0/Naeiltour-Setup.exe" download="Naeiltour-Setup.exe">설치 파일 다운로드</a>
+    <p class="file-note">약 20.4MB · 앱 본체는 설치 중 자동으로 다운로드합니다.</p>
+    <ol aria-label="설치 순서">
+      <li><h2>파일 실행</h2><p>다운로드한 <strong>Naeiltour-Setup.exe</strong>를 실행하세요.</p></li>
+      <li><h2>정보 입력</h2><p><strong>부서</strong>를 선택하고 <strong>이름</strong>을 직급 없이 입력하세요.<br>초대코드 입력란이 보이면 전달받은 코드를 입력하세요.</p></li>
+      <li><h2>설치 시작</h2><p><strong>설치 시작</strong>을 누르고 기다리세요. 완료되면 앱이 자동으로 열립니다.<br>앱에 <strong>연결됨</strong>이 표시되면 사용할 수 있습니다.</p></li>
+    </ol>
+    <section class="help" aria-labelledby="help-title">
+      <h2 id="help-title">진행이 안 될 때</h2>
+      <dl>
+        <div><dt>서버 연결 실패</dt><dd>사내 네트워크 연결을 확인한 뒤 <strong>다시 연결</strong>을 누르세요.</dd></div>
+        <div><dt>초대코드 오류</dt><dd>입력한 코드를 확인하세요. 승인 대기 안내가 나오면 확인 번호를 관리자에게 전달하세요.</dd></div>
+        <div><dt>다운로드 중단</dt><dd>연결이 복구되면 <strong>이어받기</strong>를 누르세요.</dd></div>
+      </dl>
+      <p class="contact">기존 설치 PC는 화면에 표시된 <strong>앱 열기</strong> 또는 <strong>업데이트 설치</strong>를 누르세요.<br>문제가 계속되면 오류 화면을 관리자에게 전달해 주세요.</p>
+    </section>
+    <footer><span>Naeiltour Agent</span><span>설치기 1.0.0 · 2026.12.23</span></footer>
+  </main>
+</body>
+</html>
